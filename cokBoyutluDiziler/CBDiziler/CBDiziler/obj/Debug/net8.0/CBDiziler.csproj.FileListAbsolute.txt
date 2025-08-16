@@ -1,0 +1,14 @@
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\bin\Debug\net8.0\CBDiziler.exe
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\bin\Debug\net8.0\CBDiziler.deps.json
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\bin\Debug\net8.0\CBDiziler.runtimeconfig.json
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\bin\Debug\net8.0\CBDiziler.dll
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\bin\Debug\net8.0\CBDiziler.pdb
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.AssemblyInfoInputs.cache
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.AssemblyInfo.cs
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.csproj.CoreCompileInputs.cache
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.dll
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\refint\CBDiziler.dll
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.pdb
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\CBDiziler.genruntimeconfig.cache
+C:\Users\Yasin\source\repos\algoritmaTasarimi\cokBoyutluDiziler\CBDiziler\CBDiziler\obj\Debug\net8.0\ref\CBDiziler.dll
